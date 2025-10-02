@@ -1,0 +1,46 @@
+export const SCHOOLS = [
+  'Jensen Gymnasium Stockholm',
+  'Jensen Gymnasium Göteborg',
+  'Jensen Gymnasium Malmö',
+  'Jensen Gymnasium Uppsala',
+  'Jensen Gymnasium Eskilstuna',
+];
+
+export const GRADES = [
+  'Year 1',
+  'Year 2',
+  'Year 3',
+];
+
+export const INTERESTS = [
+  'Programming',
+  'Gaming',
+  'Music',
+  'Sports',
+  'Art',
+  'Movies',
+  'Reading',
+  'Travel',
+  'Photography',
+  'Cooking',
+  'Fitness',
+  'Fashion',
+  'Dance',
+  'Theater',
+  'Writing',
+  'Design',
+  'Science',
+  'Math',
+  'History',
+  'Languages',
+  'Animation',
+  'Video Editing',
+  'Podcasting',
+  'Streaming',
+  'E-sports',
+  'Board Games',
+  'Anime/Manga',
+  'Volunteering',
+  'Entrepreneurship',
+  'Economics',
+];
